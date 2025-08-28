@@ -1,0 +1,12 @@
+langchain
+langchain-google-genai
+google-generativeai
+chromadb
+faiss-cpu
+tiktoken
+pydantic
+fastapi
+uvicorn
+streamlit
+pandas
+python-dotenv
